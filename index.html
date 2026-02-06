@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="app">
+    <h2>Todo List</h2>
+
+    <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Add a todo...">
+        <input type="date" id="dateInput">
+        <button id="addTask">+</button>
+    </div>
+
+    <div class="task-action">
+        <button id="filterBtn">Filter</button>
+        <button id="clearBtn">Delete All</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Deadline</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskList">
+            <tr>
+                <td colspan="4" class="no-data">No task available</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="JS/script.js"></script>
+</body>
+</html>
